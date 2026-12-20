@@ -10,6 +10,6 @@ Unter Windows die ZIP vollständig entpacken und critiq.exe öffnen. Unter Andro
 
 ## Updates
 
-Von 3.1 aus installierst du 3.4 einmalig über die Downloadlinks. Ab Version 3.4 prüft Critiq beim Start automatisch auf Updates und lädt neue Pakete nach Signaturprüfung herunter. Unter Einstellungen → App-Updates kannst du die Installation bestätigen oder den automatischen Download ausschalten. Windows legt einen neuen Programmordner an. Starte die dort markierte critiq.exe. Android öffnet den Systemdialog zur Installation. Die Datei update.json liest die App selbst.
+Von 3.1 aus installierst du die aktuelle Version einmalig über die Downloadlinks. Ab Version 3.4 prüft Critiq beim Start automatisch auf Updates und lädt neue Pakete nach Signaturprüfung herunter. Unter Einstellungen → App-Updates kannst du die Installation bestätigen oder den automatischen Download ausschalten. Windows legt einen neuen Programmordner an. Starte die dort markierte critiq.exe. Android öffnet den Systemdialog zur Installation. Die Datei update.json liest die App selbst.
 
- Vor jedem Update eine Sicherung erstellen. Dieses Repository enthält die Downloadseite und fertige Versionen. Der Quellcode der App bleibt privat.
+Vor jedem Update eine Sicherung erstellen. Dieses Repository enthält die Downloadseite und fertige Versionen. Der Quellcode der App bleibt privat.
