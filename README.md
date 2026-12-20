@@ -8,4 +8,8 @@ Bewerte Filme, Serien, Staffeln und Folgen. Gestalte dein Profil und verfolge de
 
 Unter Windows die ZIP vollständig entpacken und critiq.exe öffnen. Unter Android die APK installieren. Für die Suche einen eigenen [TMDB-Lesezugriffstoken](https://www.themoviedb.org/settings/api) in den Einstellungen speichern. Die öffentliche Ausgabe speichert deine Bibliothek lokal.
 
-Unter **Einstellungen → App-Updates** findest du neue Versionen. Vor jedem Update eine Sicherung erstellen. Dieses Repository enthält die Downloadseite und fertige Versionen. Der Quellcode der App bleibt privat.
+## Updates
+
+Von 3.1 aus installierst du 3.4 einmalig über die Downloadlinks. Ab Version 3.4 prüft Critiq beim Start automatisch auf Updates und lädt neue Pakete nach Signaturprüfung herunter. Unter Einstellungen → App-Updates kannst du die Installation bestätigen oder den automatischen Download ausschalten. Windows legt einen neuen Programmordner an. Starte die dort markierte critiq.exe. Android öffnet den Systemdialog zur Installation. Die Datei update.json liest die App selbst.
+
+ Vor jedem Update eine Sicherung erstellen. Dieses Repository enthält die Downloadseite und fertige Versionen. Der Quellcode der App bleibt privat.
