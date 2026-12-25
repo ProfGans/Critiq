@@ -4,7 +4,11 @@
 
 Bewerte Filme, Serien, Staffeln und Folgen. Gestalte dein Profil und verfolge deine Jahresziele.
 
-## Neu in Critiq 4.2.0
+## Neu in Critiq 4.2.1
+
+Neue Bewertungen verwenden wieder allgemeine Kategorien für Filme, Serien oder Spiele. Das Genre ändert die Gewichtung nicht mehr. Gespeicherte Bewertungen bleiben erhalten. Eigene Vorlagen für Filme und Serien kannst du weiterhin manuell auswählen.
+
+## Critiq 4.2.0
 
 - Durchsuche die Besetzung nach Namen und Rollen. In der Filmografie zeigt „Auftritte nach Folge“, in welchen Folgen eine Person bei TMDB gelistet ist.
 - Vergleiche Filme und Serien getrennt. Für den Seriendurchschnitt zählt jede Serie einmal.
