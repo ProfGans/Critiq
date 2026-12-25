@@ -6,7 +6,11 @@ Bewerte Filme, Serien, Staffeln und Folgen. Gestalte dein Profil und verfolge de
 
 ![Critiq mit Beispieldaten](profil.png)
 
-Unter Windows die ZIP vollständig entpacken und critiq.exe öffnen. Unter Android die APK installieren. Für die Suche einen eigenen [TMDB-Lesezugriffstoken](https://www.themoviedb.org/settings/api) in den Einstellungen speichern. Die öffentliche Ausgabe speichert deine Bibliothek lokal.
+Unter Windows die ZIP vollständig entpacken und critiq.exe öffnen. Unter Android die APK installieren. Für die Suche einen eigenen [TMDB-Lesezugriffstoken](https://www.themoviedb.org/settings/api) in den Einstellungen speichern.
+
+## Konto und Synchronisierung
+
+Ohne Anmeldung bleibt die Bibliothek lokal. Unter „Mein Profil“ im Hauptprofil kannst du ein Konto erstellen. Bestätige deine E-Mail und melde dich auf beiden Geräten mit demselben Konto an. Critiq synchronisiert deine Sammlung dann über Supabase. Beim Abmelden bleibt die lokale Kopie erhalten.
 
 ## Updates
 
