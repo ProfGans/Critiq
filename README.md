@@ -4,6 +4,12 @@
 
 Bewerte Filme, Serien, Staffeln und Folgen. Gestalte dein Profil und verfolge deine Jahresziele.
 
+## Neu in Critiq 4.2.0
+
+- Durchsuche die Besetzung nach Namen und Rollen. In der Filmografie zeigt „Auftritte nach Folge“, in welchen Folgen eine Person bei TMDB gelistet ist.
+- Vergleiche Filme und Serien getrennt. Für den Seriendurchschnitt zählt jede Serie einmal.
+- Verfolge Spin-offs und Prequels in verknüpften Filmreihen. Vergleiche unter „Statistiken → Filmreihen“ Fortschritt, persönliche Noten und Wiedergabezeit.
+
 ![Critiq mit Beispieldaten](profil.png)
 
 Unter Windows die ZIP vollständig entpacken und critiq.exe öffnen. Unter Android die APK installieren. Für die Suche einen eigenen [TMDB-Lesezugriffstoken](https://www.themoviedb.org/settings/api) in den Einstellungen speichern.
