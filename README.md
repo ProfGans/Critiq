@@ -4,7 +4,13 @@
 
 Bewerte Filme, Serien, Staffeln und Folgen. Gestalte dein Profil und verfolge deine Jahresziele.
 
-## Neu in Critiq 4.2.1
+## Neu in Critiq 4.3.0
+
+- Unter „Entdecken“ lädt Critiq beim Scrollen automatisch weitere Filme und Serien. „Zum Filmmix“ führt zu Filmen aus unterschiedlichen Jahrzehnten.
+- Das mobile Menü zeigt nach dem Scrollen und erneuten Öffnen wieder alle Ordner.
+- Ab dieser Version startest du künftige Updates direkt im Update-Hinweis.
+
+## Critiq 4.2.1
 
 Neue Bewertungen verwenden wieder allgemeine Kategorien für Filme, Serien oder Spiele. Das Genre ändert die Gewichtung nicht mehr. Gespeicherte Bewertungen bleiben erhalten. Eigene Vorlagen für Filme und Serien kannst du weiterhin manuell auswählen.
 
@@ -24,6 +30,6 @@ Ohne Anmeldung bleibt die Bibliothek lokal. Unter „Mein Profil“ im Hauptprof
 
 ## Updates
 
-Von 3.1 aus installierst du die aktuelle Version einmalig über die Downloadlinks. Ab Version 3.4 prüft Critiq beim Start automatisch auf Updates und lädt neue Pakete nach Signaturprüfung herunter. Unter Einstellungen → App-Updates kannst du die Installation bestätigen oder den automatischen Download ausschalten. Windows legt einen neuen Programmordner an. Starte die dort markierte critiq.exe. Android öffnet den Systemdialog zur Installation. Die Datei update.json liest die App selbst.
+Ab 3.4 prüft Critiq beim Start auf Updates und lädt signierte Pakete automatisch, wenn du diese Funktion aktiviert hast. Von 4.2.1 aus wählst du unter „Einstellungen → App-Updates“ die Installation. Schließe unter Windows die alte Version und starte die markierte critiq.exe. Passe deine alte Verknüpfung bei Bedarf an. Ab 4.3.0 startet Windows die neue Version mit „Aktualisieren & neu starten“. Android verlangt eine Systembestätigung. Bei älteren Versionen ohne Updater nutze die Downloadlinks. Die Datei update.json liest die App selbst.
 
 Vor jedem Update eine Sicherung erstellen. Dieses Repository enthält die Downloadseite und fertige Versionen. Der Quellcode der App bleibt privat.
